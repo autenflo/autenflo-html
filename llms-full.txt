@@ -1,0 +1,115 @@
+# autenflo
+
+> autenflo is a software company. Tagline: "Business Operations, Automated." It builds connected, industry-specific products that help businesses organise operations, coordinate teams, automate repetitive work and improve visibility. Product line: Enroll (Education & Training), Supply (Wholesale & Distribution), Estate (Real Estate), Care (Healthcare), Cargo (Export & International Trade), Fleet (Logistics & Transportation), Works (Manufacturing) and Talent (Recruitment & Staffing). Contact: hello@autenflo.com.
+
+## Scope and limits
+
+- Product demos are interactive and use simulated data.
+- Supply does not replace accounting or inventory ERP. Care covers administrative operations only, with no clinical decisions. Cargo does not promise automatic legal or customs compliance. Fleet makes no GPS tracking claims. Works does not replace ERP or MRP. Talent is not an HRMS or payroll system.
+- Blog articles are written in Hinglish (Hindi in Latin script); all other pages are in English.
+
+## Main pages
+
+- [Autenflo | Business Operations, Automated Software](https://autenflo.com/): Autenflo builds eight connected operations products for education, wholesale, real estate, healthcare, export, logistics, manufacturing and staffing.
+- [AI Training for Schools, Colleges & ITIs | autenflo](https://autenflo.com/ai-training-for-schools-and-colleges/): Daily 1 ghante ki live online AI class: Schools ₹6,999, Colleges ₹9,999, Others ₹8,999 per month. ITIs, workplaces aur institutions ke liye.
+- [About Autenflo | Industry-Specific Operations Software](https://autenflo.com/about-autenflo/): Autenflo is a software company building one connected operations product for each of eight industries, with honest demos, a clear scope and care for data.
+- [Book a Demo and Contact Autenflo | Operations Software](https://autenflo.com/contact/): Book a demo of an Autenflo product or send a question. Share your industry and product interest, or reach us on WhatsApp, email, Instagram or LinkedIn.
+
+## Products
+
+- [Enroll: Admission & Fee Follow-up Software | Autenflo](https://autenflo.com/products/enroll/): Enroll helps institutes and training providers track enquiries, counselling, admissions and fee follow-up. Try the interactive demo with sample data.
+- [Supply: Order & Collection Software for Distributors](https://autenflo.com/products/supply/): Supply helps wholesalers and distributors coordinate retailer orders, sales reps, dispatch and dealer collections. Explore the sample dashboard.
+- [Estate: Real Estate Lead & Site Visit Software | Autenflo](https://autenflo.com/products/estate/): Estate helps brokers and developers qualify property leads, schedule site visits and track bookings and payment milestones. See the sample dashboard.
+- [Care: Clinic Appointment & Reminder Software | Autenflo](https://autenflo.com/products/care/): Care helps clinics coordinate appointments, doctor schedules, reminders and missed-visit follow-up. Administrative operations only. Try the demo.
+- [Cargo: Export Order & Shipment Coordination | Autenflo](https://autenflo.com/products/cargo/): Cargo helps exporters coordinate buyer enquiries, quotations, orders, shipments, document checklists and receivables. Try the interactive demo.
+- [Fleet: Dispatch & Proof of Delivery Software | Autenflo](https://autenflo.com/products/fleet/): Fleet helps transport companies coordinate bookings, vehicle and driver allocation, dispatch, proof of delivery, freight billing and collections.
+- [Works: Production Planning & Work Order Software | Autenflo](https://autenflo.com/products/works/): Works helps manufacturers coordinate sales orders, material requests, work orders, job work, quality checks and dispatch. It does not replace your ERP.
+- [Talent: Recruitment & Staffing Agency Software | Autenflo](https://autenflo.com/products/talent/): Talent helps recruitment and staffing agencies coordinate client vacancies, candidates, interviews, offers, joining, replacements and invoicing.
+- [Autenflo Products: Enroll, Supply, Estate, Care & More](https://autenflo.com/products/): Eight autenflo products for eight industries: Enroll, Supply, Estate, Care, Cargo, Fleet, Works and Talent. See what each covers and how they connect.
+
+## Industries
+
+- [Education & Training Operations: Admissions to Fees](https://autenflo.com/industries/education-training/): Where institute operations break between enquiry and fee payment: missed counselling slots, unfinished admissions and late fees, and how to fix each stage.
+- [Wholesale Distribution Operations: Orders and Dues](https://autenflo.com/industries/wholesale-distribution/): How wholesalers and distributors handle dealer orders, rep visits, schemes, dispatch and outstanding payments, and where information tends to get lost.
+- [Real Estate Sales Operations: Enquiry to Handover Guide](https://autenflo.com/industries/real-estate/): How brokers and developers move buyers from first enquiry through site visits, negotiation, booking and payment milestones, and where deals tend to stall.
+- [Healthcare Admin: Clinic Appointments and Follow-up](https://autenflo.com/industries/healthcare/): How clinics run registration, appointments, reminders, front-desk flow, follow-ups and billing status, with patient privacy treated as a core requirement.
+- [Export Trade Operations: Enquiry to Realised Payment](https://autenflo.com/industries/export-trade/): How exporters handle overseas enquiries, quotations, supplier follow-up, freight booking, shipment paperwork and payment follow-up across time zones.
+- [Transport Operations: Booking, Dispatch and Billing](https://autenflo.com/industries/logistics-transportation/): Where transport operations lose time: booking handovers, vehicle allocation, delivery confirmations, missing proofs and late freight bills, and what helps.
+- [Manufacturing Operations: Order to Dispatch Workflow](https://autenflo.com/industries/manufacturing/): Why small manufacturers lose track between order and dispatch: material shortages, stalled work orders, job work at vendors and quality holds, and fixes.
+- [Staffing Agency Operations: Briefs to Replacements](https://autenflo.com/industries/recruitment-staffing/): Where staffing agencies lose placements: vague client briefs, slow screening, interview no-shows, joining drop-offs and replacement deadlines, and fixes.
+- [Industries We Serve | Autenflo Operations Software](https://autenflo.com/industries/): Browse the eight industries Autenflo serves, the operations problems we focus on in each, and the product, solutions and sample workflows built for them.
+
+## Solutions
+
+- [Admission Management Process: Enquiry to Enrolment](https://autenflo.com/solutions/admission-management/): Run admissions with defined stages: what moves an applicant forward, who owns the next step, and a sample stage table your counselling team can adapt.
+- [Student Fee Follow-up: Reminder Cadence and Wording](https://autenflo.com/solutions/student-fee-follow-up/): A respectful routine for upcoming and overdue student fees: who contacts families, when to escalate, a sample reminder cadence and what to track.
+- [Student Retention: Early Warning Signs and Check-ins](https://autenflo.com/solutions/student-retention-engagement/): Spot disengagement before a learner leaves: signals to watch, who checks in, a sample response checklist and the measures that show whether it helps.
+- [Retailer Order Management: Intake to Delivery Status](https://autenflo.com/solutions/retailer-order-management/): Collect retailer orders from calls, chats and visits, then track each to delivery with clear statuses, an intake checklist and a way to handle shortages.
+- [Distributor Sales Management: Beats, Visits, Schemes](https://autenflo.com/solutions/distributor-sales-management/): Coordinate distributor sales reps with planned beats, useful dealer visits and controlled scheme messages. Includes a sample visit checklist to adapt.
+- [Outstanding Payment Collection from Dealers: Process](https://autenflo.com/solutions/outstanding-payment-collection/): Recover dealer outstandings with an ageing review, dated payment promises and clear dispute handling. Includes an action table and sample messages.
+- [Real Estate Lead Management: Qualify, Assign, Follow](https://autenflo.com/solutions/real-estate-lead-management/): Qualify property enquiries with visible criteria, assign each to one agent and keep follow-ups moving. Includes a sample lead scorecard you can adapt.
+- [Site Visit Management: Schedule, Remind, Follow Up](https://autenflo.com/solutions/site-visit-management/): Schedule property site visits, prevent clashes, confirm attendance and record useful feedback afterwards. Includes sample visit messages to adapt.
+- [Clinic Appointment Management: Booking and Reminders](https://autenflo.com/solutions/clinic-appointment-management/): Organise clinic booking, doctor calendars and appointment reminders with clear statuses and privacy-conscious rules. For front-desk administration.
+- [Patient Follow-up and Missed Visit Recovery: A Guide](https://autenflo.com/solutions/patient-follow-up/): Administrative patient follow-up after visits and no-shows: instructed return dates, discreet outreach, sample messages and rules for closing cases.
+- [Export Order Management: Enquiry to Shipment Process](https://autenflo.com/solutions/export-order-management/): Follow a confirmed export order through supplier readiness, packing, booking and sailing with named owners, a supplier checklist and the numbers to watch.
+- [Export Document Coordination: Checklist and Handover](https://autenflo.com/solutions/export-document-coordination/): Coordinate shipment paperwork with a shared checklist: who prepares each paper, who receives it, how handovers are logged and what the tool does not check.
+- [Buyer Enquiry Management: Quotes and Follow-up for Export](https://autenflo.com/solutions/buyer-enquiry-management/): Handle overseas buyer enquiries with one record per buyer, a quotation checklist and dated follow-ups, so quotes do not stall before an order is placed.
+- [Vehicle Dispatch Management: Allocate Vehicles and Drivers](https://autenflo.com/solutions/vehicle-dispatch-management/): Allocate vehicles and drivers to bookings, run a pre-departure check and keep trip status accurate from dispatcher updates. No location tracking involved.
+- [Proof of Delivery Management: Collect, Chase, Bill](https://autenflo.com/solutions/proof-of-delivery-management/): Collect delivery proof, record exceptions and release freight bills only once proof is in hand, using sample exception codes. No GPS involved.
+- [Production Workflow Management: Orders and Work in Progress](https://autenflo.com/solutions/production-workflow-management/): Plan production orders, track material and quality checks, and see work in progress by stage with a shift handover note you can adapt. Not an ERP or MRP.
+- [Job Work Tracking: Material Sent to and From Vendors](https://autenflo.com/solutions/job-work-tracking/): Track material sent out for job work and received back, with a movement register, due dates and vendor follow-up. A coordination aid, not an ERP or MRP.
+- [Candidate and Interview Management: Screening to Interview](https://autenflo.com/solutions/candidate-interview-management/): Coordinate candidate screening and interview rounds with one record per candidate, a screening call checklist and feedback captured the same day.
+- [Placement Management: Offer, Joining and Replacement](https://autenflo.com/solutions/placement-management/): Track offers, joining dates and the replacement window after a candidate starts, with a check-in schedule and clear owners. Not an HRMS or payroll tool.
+- [Client Vacancy Management: Roles, Invoices, Collections](https://autenflo.com/solutions/client-vacancy-management/): Manage client vacancies for a staffing agency: capture each brief, track fill progress, report to clients weekly and follow invoices through collection.
+- [Operations Solutions by Workflow and Industry | Autenflo](https://autenflo.com/solutions/): Twenty workflow solutions across eight industries, from admission management to proof of delivery and placements. Find the workflow you want to fix.
+
+## Resources
+
+- [How to Choose the First Workflow to Automate | autenflo](https://autenflo.com/resources/choose-first-workflow-to-automate/): A practical guide to picking the first workflow to automate: five tests, a simple scoring method, poor first choices and how to run a small pilot.
+- [Spreadsheets vs Operations Software: When to Move | autenflo](https://autenflo.com/resources/spreadsheets-vs-operations-software/): Spreadsheets are excellent until coordination grows. Learn where they work, where they strain and when purpose-built operations software is worth adopting.
+- [WhatsApp Business App vs Platform: Which Fits? | autenflo](https://autenflo.com/resources/whatsapp-business-app-vs-platform/): Compare the WhatsApp Business app with the WhatsApp Business Platform: who each suits, what changes with shared inboxes, templates and consent.
+- [Data Handling Basics for Operations Software | autenflo](https://autenflo.com/resources/data-handling-basics-for-operations-software/): Core data handling practices for operations software: collect less, control access, know where data lives, set retention and question vendors.
+- [How to Evaluate Operations Software Vendors | autenflo](https://autenflo.com/resources/how-to-evaluate-operations-software/): A step-by-step way to evaluate operations software vendors: define the problem, test with your own scenario, ask the right questions and check the limits.
+- [What Automation Can and Cannot Do in Operations | autenflo](https://autenflo.com/resources/what-automation-can-and-cannot-do/): A clear explainer on business automation: tasks it handles well, what still needs people, how it fails and how to keep control of automated workflows.
+- [Autenflo Resources: Practical Guides on Operations Software](https://autenflo.com/resources/): Guides by industry and workflow, six original guides on choosing, evaluating and running operations software, plus scenarios and the Hinglish blog.
+
+## Blog index and categories
+
+- [Autenflo Blog: Practical Articles by Industry and Topic](https://autenflo.com/blog/): Hinglish articles on WhatsApp replies, follow-up, clinic appointments, admissions and property leads. Browse by industry and find the related product.
+- [Education & Training Blog Articles | Autenflo Blog](https://autenflo.com/blog/category/education-training/): Hinglish articles for institutes: admission enquiry replies, WhatsApp follow-up for admissions and fees, and AI training for schools and college students.
+- [Healthcare Blog Articles for Clinics | Autenflo Blog](https://autenflo.com/blog/category/healthcare/): Hinglish articles on clinic appointment reminders and reducing no-shows. Administrative messaging only, with links to the Care product and solutions.
+- [Real Estate Blog Articles for Dealers | Autenflo Blog](https://autenflo.com/blog/category/real-estate/): Hinglish articles for property dealers: lead follow-up automation and message templates for site visit follow-up, with links to the Estate product.
+- [General Blog Articles on Replies and Follow-up | Autenflo](https://autenflo.com/blog/category/general/): Hinglish articles on WhatsApp customer replies, follow-up templates and everyday uses of AI in business, with links to guides, products and solutions.
+
+## Blog articles (Hinglish)
+
+- [Business Me AI Automation Kahan Se Shuru Karein: Pehla Kadam](https://autenflo.com/blog/patna-business-ai-automation-kahan-se-shuru-karein/): Dukandaar, clinic aur coaching owner ke liye AI automation ka pehla kadam: kaunsa kaam pehle, kaunsa baad me, aur 7 din ka seedha plan, ek ek karke.
+- [AI Automation Ka Kharcha: Staff Vs AI Ka Seedha Hisaab](https://autenflo.com/blog/patna-ai-automation-kharcha-staff-vs-ai/): Staff rakhna sasta padta hai ya AI automation? Chhote business ke liye saal bhar ka seedha hisaab, apna formula aur dono ki asli seemayein, ek jagah.
+- [Business Ke Liye WhatsApp Automation Ki Poori Guide](https://autenflo.com/blog/bihar-business-whatsapp-automation-guide/): Vyapari ke liye WhatsApp automation ki poori guide: kya automate hota hai, kaise shuru karein, kya na karein aur kitne din me result dikhta hai.
+- [WhatsApp Business App Vs API: Chhote Business Kya Chunein](https://autenflo.com/blog/whatsapp-business-app-vs-api-bihar/): WhatsApp Business app free hai, API automation deta hai. Dono me farak, kharcha, seemayein aur chhote business ke liye kaun sa kab chunna chahiye.
+- [Vyapari Ke Liye AI Automation: Enquiry Se Payment Tak](https://autenflo.com/blog/muzaffarpur-vyapari-ai-automation/): Dukandaar, transporter aur seasonal seller ke liye AI automation kaise kaam karta hai: enquiry, rate, order aur payment ka seedha tareeka, step by step.
+- [Retail Aur Transport Ke Liye AI: Rate Quote Se Payment Tak](https://autenflo.com/blog/muzaffarpur-retail-transport-ai-use/): Retail dukandaar aur transporter AI se kya kya karwa sakte hain: rate quote, gaadi status, order update aur freight payment reminder, seedhe tareeke se.
+- [Coaching Institute WhatsApp Automation: Admission Se Fees](https://autenflo.com/blog/coaching-institute-whatsapp-automation-admission-fees/): Coaching aur tuition ke liye WhatsApp automation: enquiry, demo class, admission aur fees ke 5 padav, har padav ka message aur kya automate na karein.
+- [Coaching Admission Enquiry Ka Reply Kaise Karein: Templates](https://autenflo.com/blog/coaching-admission-enquiry-reply-templates/): Coaching admission enquiry ka reply kaise karein: fees, batch timing, demo aur "sochke batate hain" ke 8 copy-paste templates aur aam galtiyan.
+- [Clinic Ke Liye WhatsApp Appointment Reminder: Setup Guide](https://autenflo.com/blog/clinic-whatsapp-appointment-reminder-setup/): Clinic me WhatsApp appointment reminder kaise lagayein: kab bhejein, kya likhein, consent, Business app vs API aur patient ki privacy ke niyam.
+- [Clinic Me No-Show Kaise Kam Karein: 5 Practical Tareeke](https://autenflo.com/blog/clinic-no-show-kam-karne-ke-tareeke/): Clinic me patient bina batae nahi aate? Jaaniye no-show kam karne ke 5 practical tareeke: reminder, confirm, reschedule, waitlist aur ek honest fee policy.
+- [Real Estate Lead Follow-up Automation: Dealer Ke Liye Guide](https://autenflo.com/blog/real-estate-lead-follow-up-automation-guide/): Property dealer aur builder ke liye lead follow-up automation guide: lead kahan se aati hai, kab kya bhejein, kya automate karein aur kya kabhi nahi.
+- [Site Visit Ke Baad Follow-up: Property Dealer Ke Templates](https://autenflo.com/blog/site-visit-follow-up-property-dealer-templates/): Site visit ke baad property customer ko kya message bhejein? 8 copy-paste templates: dhanyavaad, rate, parivaar ke liye aur hesitation par jawab.
+- [WhatsApp Par Customer Ko Reply Kaise Dein: 7 Zaroori Rules](https://autenflo.com/blog/whatsapp-par-customer-ko-reply-kaise-dein-rules/): WhatsApp par customer ko reply kaise dein: 7 zaroori rules jo order badhate hain, kitni der me reply dein, kya likhein aur kin galtiyon se bachein.
+- [WhatsApp Par Customer Ko Professional Reply: 15 Templates](https://autenflo.com/blog/whatsapp-customer-reply-ready-templates/): WhatsApp par customer ko professional reply ke 15 ready Hinglish templates: rate, stock, order, payment, delay, shikayat aur review request.
+- [Customer Follow Up Message Template Hindi Me (Copy-Paste)](https://autenflo.com/blog/customer-follow-up-message-template-hindi/): Customer follow up message Hindi me kaise likhein: 1, 3, 7 din ke copy-paste templates, alag alag business ke liye aur kya kabhi nahi likhna chahiye.
+- [Follow-up Kab Karein: Bina Pareshan Kiye Message Bhejein](https://autenflo.com/blog/follow-up-kab-karein-bina-pareshan-kiye/): Customer follow-up kab karein aur kitni baar? 1-3-7 din ka rule, business ke hisaab se timing, kab rukna hai aur pareshan kiye bina kaise yaad dilayein.
+- [Schools Me AI Training: Teachers Aur Students Ke Liye](https://autenflo.com/blog/bihar-schools-ai-training/): Schools me AI training me kya sikhayein: teachers pehle, students ke liye safe use, 4 hafte ka plan, risks aur principal ke sawalon ke jawab, ek jagah.
+- [College Students Ke Liye AI Training: Kya Sikhna Chahiye](https://autenflo.com/blog/college-students-ai-training/): College students ko AI me kya sikhna chahiye: prompting, research verify karna, resume, data, coding aur ethics. 30 din ka plan aur kya na karein.
+- [Business Me AI Ka Use Kaise Karein: 10 Aasaan Tareeke](https://autenflo.com/blog/business-me-ai-ka-use-kaise-karein/): Business me AI ka use kaise karein: enquiry reply, follow-up, quotation, invoice, reminder, stock alert aur report jaise 10 tareeke aur shuruaat.
+- [AI Se Business Ke 5 Manual Kaam Automate Kaise Karein](https://autenflo.com/blog/ai-se-business-manual-kaam-automate/): AI se business ke 5 manual kaam automate kaise karein: enquiry entry, follow-up, invoice, reminder aur roz ka report, pehle-baad ke hisaab ke saath.
+
+## Policies
+
+- [Privacy Policy: Aapka Data Kaise Use Hota Hai | autenflo](https://autenflo.com/privacy-policy/): autenflo kaun si jaankari leta hai, kyun leta hai, kitne samay rakhta hai aur kin ke saath share karta hai. Aapke adhikar aur sampark ki details yahan.
+- [Terms of Service: Charges, AI Seema, Cancellation | autenflo](https://autenflo.com/terms-of-service/): autenflo ki service, charges, AI ki seema, payment aur cancellation ke niyam. Shuru karne se pehle ye saari shartein ek baar dhyan se padh lijiye.
+
+## Files
+
+- [sitemap.xml](https://autenflo.com/sitemap.xml)
+- [llms.txt](https://autenflo.com/llms.txt)
