@@ -1,0 +1,160 @@
+url,action,target,status_code,reason,phase
+/,update,,,Rewrite around 8-product ecosystem,5
+/404.html,update,,,"New chrome, English copy, links to products",2
+/ai-whatsapp-automation-patna/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-gaya/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-bhagalpur/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-muzaffarpur/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-purnia/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-darbhanga/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-bihar-sharif/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-arrah/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-lucknow/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-varanasi/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-prayagraj/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-gorakhpur/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-ayodhya/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-mirzapur/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-jaunpur/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-azamgarh/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-ranchi/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-jamshedpur/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-dhanbad/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-bokaro/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-deoghar/,remove,,410,City landing page removed; no genuinely relevant replacement,2
+/ai-whatsapp-automation-bihar/,redirect,/resources/whatsapp-business-app-vs-platform/,301,State hub removed; topic (AI WhatsApp automation) maps to the WhatsApp guide,2
+/ai-whatsapp-automation-uttar-pradesh/,redirect,/resources/whatsapp-business-app-vs-platform/,301,State hub removed; topic (AI WhatsApp automation) maps to the WhatsApp guide,2
+/ai-whatsapp-automation-jharkhand/,redirect,/resources/whatsapp-business-app-vs-platform/,301,State hub removed; topic (AI WhatsApp automation) maps to the WhatsApp guide,2
+/ai-whatsapp-automation-bihar-up-jharkhand/,redirect,/resources/whatsapp-business-app-vs-platform/,301,Cities hub removed; same topic maps to the WhatsApp guide,2
+/ai-automation-for-coaching-institutes/,redirect,/industries/education-training/,301,Direct equivalent,6
+/ai-automation-for-clinics-and-hospitals/,redirect,/industries/healthcare/,301,Direct equivalent,6
+/ai-automation-for-real-estate/,redirect,/industries/real-estate/,301,Direct equivalent,6
+/ai-automation-for-transport-and-logistics/,redirect,/industries/logistics-transportation/,301,Direct equivalent,6
+/ai-automation-for-d2c-and-retail/,redirect,/industries/,301,No matching industry in new lineup; hub is closest relevant page,6
+/ai-automation-for-professional-services-and-agencies/,redirect,/industries/,301,No matching industry in new lineup; hub is closest relevant page,6
+/ai-automation-for-businesses/,redirect,/industries/,301,Old industries hub replaced by new hub,6
+/blog/,update,,,"Category navigation, neutral copy",10
+/blog/ai-se-business-manual-kaam-automate/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/bihar-business-whatsapp-automation-guide/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/bihar-schools-ai-training/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/business-me-ai-ka-use-kaise-karein/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/clinic-no-show-kam-karne-ke-tareeke/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/clinic-whatsapp-appointment-reminder-setup/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/coaching-admission-enquiry-reply-templates/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/coaching-institute-whatsapp-automation-admission-fees/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/college-students-ai-training/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/customer-follow-up-message-template-hindi/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/follow-up-kab-karein-bina-pareshan-kiye/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/muzaffarpur-retail-transport-ai-use/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/muzaffarpur-vyapari-ai-automation/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/patna-ai-automation-kharcha-staff-vs-ai/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/patna-business-ai-automation-kahan-se-shuru-karein/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/real-estate-lead-follow-up-automation-guide/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/site-visit-follow-up-property-dealer-templates/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/whatsapp-business-app-vs-api-bihar/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/whatsapp-customer-reply-ready-templates/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/blog/whatsapp-par-customer-ko-reply-kaise-dein-rules/,update,,,"Keep URL; category, related product, schema; market-neutral title/intro where regional",10
+/about-autenflo/,update,,,Keep URL for equity; rewrite as software company; fix Patna/Muzaffarpur inconsistency,5
+/privacy-policy/,update,,,New chrome; fill placeholders (owner/lawyer); remove regional wording,2 (content review 11)
+/terms-of-service/,update,,,New chrome; remove fixed pricing/offers; owner/lawyer review,2 (content review 11)
+/ai-training-for-schools-and-colleges/,update,,,Keep URL; out of main nav; keep own pricing; form without fake success,9
+/sitemap.xml,update,,,Regenerate from new registry,2
+/robots.txt,keep,,,Keep AI crawler allow rules,2
+/llms.txt,update,,,Rewrite for software positioning,2
+/llms-full.txt,update,,,Rewrite for new products/industries,11
+/cities/,redirect,/resources/whatsapp-business-app-vs-platform/,301,Legacy source; previously -> cities hub (now removed); rewritten to avoid chain,2
+/bihar/,redirect,/resources/whatsapp-business-app-vs-platform/,301,Legacy source; previously -> state hub (removed); rewritten to avoid chain,2
+/uttar-pradesh/,redirect,/resources/whatsapp-business-app-vs-platform/,301,Legacy source; previously -> state hub (removed); rewritten to avoid chain,2
+/jharkhand/,redirect,/resources/whatsapp-business-app-vs-platform/,301,Legacy source; previously -> state hub (removed); rewritten to avoid chain,2
+/bihar/patna/,remove,,410,Legacy source of removed city page; 410 to match,2
+/bihar/gaya/,remove,,410,Legacy source of removed city page; 410 to match,2
+/bihar/bhagalpur/,remove,,410,Legacy source of removed city page; 410 to match,2
+/bihar/muzaffarpur/,remove,,410,Legacy source of removed city page; 410 to match,2
+/bihar/purnia/,remove,,410,Legacy source of removed city page; 410 to match,2
+/bihar/darbhanga/,remove,,410,Legacy source of removed city page; 410 to match,2
+/bihar/bihar-sharif/,remove,,410,Legacy source of removed city page; 410 to match,2
+/bihar/arrah/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/lucknow/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/varanasi/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/prayagraj/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/gorakhpur/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/ayodhya/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/mirzapur/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/jaunpur/,remove,,410,Legacy source of removed city page; 410 to match,2
+/uttar-pradesh/azamgarh/,remove,,410,Legacy source of removed city page; 410 to match,2
+/jharkhand/ranchi/,remove,,410,Legacy source of removed city page; 410 to match,2
+/jharkhand/jamshedpur/,remove,,410,Legacy source of removed city page; 410 to match,2
+/jharkhand/dhanbad/,remove,,410,Legacy source of removed city page; 410 to match,2
+/jharkhand/bokaro/,remove,,410,Legacy source of removed city page; 410 to match,2
+/jharkhand/deoghar/,remove,,410,Legacy source of removed city page; 410 to match,2
+/ai-training/,redirect,/ai-training-for-schools-and-colleges/,301,Legacy; unchanged,2
+/about/,redirect,/about-autenflo/,301,Legacy; unchanged,2
+/privacy/,redirect,/privacy-policy/,301,Legacy; unchanged,2
+/terms/,redirect,/terms-of-service/,301,Legacy; unchanged,2
+/ai-automation-for-retail-shops/,redirect,/industries/,301,"Legacy; previously -> d2c-and-retail (now redirected); point straight to hub, no chain",6
+/ai-automation-for-hotels-and-travel/,redirect,/industries/,301,"Legacy; previously -> transport page; hotels/travel is not logistics, so hub",6
+/ai-automation-for-wholesale-and-hardware/,redirect,/industries/wholesale-distribution/,301,Legacy; wholesale is now a genuine equivalent industry page,6
+/blog/missed-enquiry-check-khud-kaise-karein/,redirect,/blog/whatsapp-par-customer-ko-reply-kaise-dein-rules/,301,Legacy blog slug (also .html and no-slash variants); unchanged,10
+/blog/missed-whatsapp-enquiry-kaise-check-karein-7-din/,redirect,/blog/whatsapp-par-customer-ko-reply-kaise-dein-rules/,301,Legacy blog slug (also .html and no-slash variants); unchanged,10
+/blog/follow-up-1-3-7-din-ka-rule/,redirect,/blog/follow-up-kab-karein-bina-pareshan-kiye/,301,Legacy blog slug (also .html and no-slash variants); unchanged,10
+/blog/customer-follow-up-1-3-7-din-rule-templates/,redirect,/blog/follow-up-kab-karein-bina-pareshan-kiye/,301,Legacy blog slug (also .html and no-slash variants); unchanged,10
+/blog/whatsapp-par-60-second-me-reply/,redirect,/blog/whatsapp-customer-reply-ready-templates/,301,Legacy blog slug (also .html and no-slash variants); unchanged,10
+/blog/whatsapp-par-customer-ko-60-second-me-reply-kaise-dein/,redirect,/blog/whatsapp-customer-reply-ready-templates/,301,Legacy blog slug (also .html and no-slash variants); unchanged,10
+/products/,new,,,Products hub,3 (stub noindex in 2)
+/products/enroll/,new,,,Enroll product page,3
+/products/supply/,new,,,Supply product page,3
+/products/estate/,new,,,Estate product page,3
+/products/care/,new,,,Care product page,3
+/products/cargo/,new,,,Cargo product page,4
+/products/fleet/,new,,,Fleet product page,4
+/products/works/,new,,,Works product page,4
+/products/talent/,new,,,Talent product page,4
+/industries/,new,,,Industries hub,6 (stub noindex in 2)
+/industries/education-training/,new,,,Education & Training industry page,6
+/industries/wholesale-distribution/,new,,,Wholesale & Distribution industry page,6
+/industries/real-estate/,new,,,Real Estate industry page,6
+/industries/healthcare/,new,,,Healthcare industry page,6
+/industries/export-trade/,new,,,Export & International Trade industry page,6
+/industries/logistics-transportation/,new,,,Logistics & Transportation industry page,6
+/industries/manufacturing/,new,,,Manufacturing industry page,6
+/industries/recruitment-staffing/,new,,,Recruitment & Staffing industry page,6
+/solutions/,new,,,Solutions hub,7 (stub noindex in 2)
+/solutions/admission-management/,new,,,Education & Training: solution page,7
+/solutions/student-fee-follow-up/,new,,,Education & Training: solution page,7
+/solutions/student-retention-engagement/,new,,,Education & Training: solution page,7
+/solutions/retailer-order-management/,new,,,Wholesale & Distribution: solution page,7
+/solutions/distributor-sales-management/,new,,,Wholesale & Distribution: solution page,7
+/solutions/outstanding-payment-collection/,new,,,Wholesale & Distribution: solution page,7
+/solutions/real-estate-lead-management/,new,,,Real Estate: solution page,7
+/solutions/site-visit-management/,new,,,Real Estate: solution page,7
+/solutions/clinic-appointment-management/,new,,,Healthcare: solution page,7
+/solutions/patient-follow-up/,new,,,Healthcare: solution page,7
+/solutions/export-order-management/,new,,,Export & International Trade: solution page,8
+/solutions/export-document-coordination/,new,,,Export & International Trade: solution page,8
+/solutions/buyer-enquiry-management/,new,,,Export & International Trade: solution page,8
+/solutions/vehicle-dispatch-management/,new,,,Logistics & Transportation: solution page,8
+/solutions/proof-of-delivery-management/,new,,,Logistics & Transportation: solution page,8
+/solutions/production-workflow-management/,new,,,Manufacturing: solution page,8
+/solutions/job-work-tracking/,new,,,Manufacturing: solution page,8
+/solutions/candidate-interview-management/,new,,,Recruitment & Staffing: solution page,8
+/solutions/placement-management/,new,,,Recruitment & Staffing: solution page,8
+/solutions/client-vacancy-management/,new,,,Recruitment & Staffing: solution page,8
+/resources/,new,,,Resources hub,9 (stub noindex in 2)
+/resources/choose-first-workflow-to-automate/,new,,,Operations guide: choosing the first workflow to automate,9
+/resources/whatsapp-business-app-vs-platform/,new,,,Workflow guide: WhatsApp Business app versus the WhatsApp Business Platform,9
+/resources/spreadsheets-vs-operations-software/,new,,,Explainer: spreadsheets versus purpose-built operations software,9
+/resources/data-handling-basics-for-operations-software/,new,,,Operations guide: data handling basics for operations software,9
+/resources/how-to-evaluate-operations-software/,new,,,Operations guide: how to evaluate operations software vendors,9
+/resources/what-automation-can-and-cannot-do/,new,,,Automation explainer: what automation can and cannot do,9
+/blog/category/education-training/,new,,,Blog category page,10
+/blog/category/healthcare/,new,,,Blog category page,10
+/blog/category/real-estate/,new,,,Blog category page,10
+/blog/category/general/,new,,,Blog category page,10
+/contact/,new,,,Contact and Book a Demo (#demo),5
+/integrations/,remove,,410,Integrations section removed; the systems are bespoke,post-launch
+/integrations/whatsapp/,remove,,410,Integrations section removed; the systems are bespoke,post-launch
+/integrations/email/,remove,,410,Integrations section removed; the systems are bespoke,post-launch
+/integrations/spreadsheets/,remove,,410,Integrations section removed; the systems are bespoke,post-launch
+/integrations/payment-gateways/,remove,,410,Integrations section removed; the systems are bespoke,post-launch
+/integrations/crm/,remove,,410,Integrations section removed; the systems are bespoke,post-launch
+/integrations/accounting-software/,remove,,410,Integrations section removed; the systems are bespoke,post-launch
